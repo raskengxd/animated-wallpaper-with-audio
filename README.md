@@ -2,6 +2,12 @@
 
 Lightweight native Windows 11 desktop utility that displays centered live videos or images (preserving aspect ratio) on a pure `#000000` background behind desktop icons, with hover/click audio triggers.
 
+## Demo
+
+![LiveCenterWallpaper Demo](demo-preview.gif)
+
+[Watch with sound (`demo-preview.mp4`)](demo-preview.mp4)
+
 ## Features
 
 - **Windows 11 Desktop Layer (including 24H2 / 25H2 Raised Desktop):** Embeds a native `WS_EX_LAYERED` container cleanly between `SHELLDLL_DefView` (clickable desktop icons) and the system `WorkerW` wallpaper.
