@@ -1,0 +1,26 @@
+<Window x:Class="LiveCenterWallpaper.Windows.WallpaperWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="LiveCenterWallpaper Host"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        AllowsTransparency="False"
+        Background="#000000"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True">
+    <Canvas x:Name="RootCanvas" Background="#000000" ClipToBounds="True">
+        <MediaElement x:Name="VideoPlayer"
+                      LoadedBehavior="Manual"
+                      UnloadedBehavior="Stop"
+                      Stretch="Fill"
+                      Visibility="Collapsed"
+                      MediaOpened="VideoPlayer_MediaOpened"
+                      MediaEnded="VideoPlayer_MediaEnded"
+                      MediaFailed="VideoPlayer_MediaFailed" />
+        <Image x:Name="ImageViewer"
+               Stretch="Fill"
+               Visibility="Collapsed"
+               RenderOptions.BitmapScalingMode="HighQuality" />
+    </Canvas>
+</Window>

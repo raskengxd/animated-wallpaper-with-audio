@@ -1,0 +1,23 @@
+# Project planning & agent files
+spec.md
+task.md
+AGENTS.md
+
+# Build results
+bin/
+obj/
+publish/
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Runtime / local user files
+config.json
+diag.log
+*.log
